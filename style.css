@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    margin: 20px 30px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    font-size: 14px;
+    margin-top: 0;
+}
+
+p {
+    font-size: 12px;
+    margin-bottom: 0;
+}
+
+/* sections */
+.section1, .section2, .section3 {
+    border: 2px solid gray;
+    margin: 10px;
+    padding: 10px;
+}
+
+.section1 {
+    background-color: #eeeeff;
+}
+
+.section2 {
+    background-color: #eeffee;
+}
+
+.section3 {
+    background-color: #ffeeee;
+}
+
+/* same size for all menu items */
+.block, .inline, .inlineblock {
+    width: 100px;
+    height: 25px;
+    padding: 8px;
+    background-color: #283593;
+    color: white;
+    font-size: 14px;
+}
+
+.block {
+    display: block;
+    margin-bottom: 3px;
+}
+
+.inline {
+    display: inline;
+}
+
+.inlineblock {
+    display: inline-block;
+}
